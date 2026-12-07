@@ -1,0 +1,66 @@
+rules_version = '2';
+
+// Reglas de seguridad de Cloud Firestore para CETI Conecta.
+// Copiar en: Consola de Firebase -> Firestore Database -> Reglas -> Publicar.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Sólo cuentas de Google institucionales @ceti.mx con correo verificado
+    function institucional() {
+      return request.auth != null
+        && request.auth.token.email_verified == true
+        && request.auth.token.email.matches('.*@ceti[.]mx$');
+    }
+
+    // Cada usuario se identifica por su correo institucional (id del documento en "usuarios")
+    function miCorreo() {
+      return request.auth.token.email.lower();
+    }
+
+    function miRol() {
+      return get(/databases/$(database)/documents/usuarios/$(miCorreo())).data.rol;
+    }
+
+    function esAdmin() {
+      return institucional() && miRol() == 'admin';
+    }
+
+    function puedePublicar() {
+      return institucional() && miRol() in ['docente', 'admin'];
+    }
+
+    // USUARIO: cada quien crea su documento como estudiante; nadie puede subirse el rol a sí mismo
+    match /usuarios/{correo} {
+      allow read: if institucional();
+      allow create: if esAdmin()
+                    || (institucional() && correo == miCorreo()
+                        && request.resource.data.rol == 'estudiante');
+      allow update: if esAdmin()
+                    || (institucional() && correo == miCorreo()
+                        && request.resource.data.rol == resource.data.rol);
+      allow delete: if esAdmin();
+    }
+
+    // CATEGORIA: todos la consultan, sólo el administrador la modifica
+    match /categorias/{id} {
+      allow read: if institucional();
+      allow write: if esAdmin();
+    }
+
+    // AVISO: publican docentes y administradores; edita o borra el autor o un administrador
+    match /avisos/{id} {
+      allow read: if institucional();
+      allow create: if puedePublicar() && request.resource.data.autorCorreo == miCorreo();
+      allow update, delete: if esAdmin()
+                            || (puedePublicar() && resource.data.autorCorreo == miCorreo());
+    }
+
+    // REPORTE_OBJETO: cualquier cuenta institucional reporta; edita o borra el autor o un administrador
+    match /reportes/{id} {
+      allow read: if institucional();
+      allow create: if institucional() && request.resource.data.autorCorreo == miCorreo();
+      allow update, delete: if esAdmin()
+                            || (institucional() && resource.data.autorCorreo == miCorreo());
+    }
+  }
+}
