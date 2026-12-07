@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta del Proyecto de Diseño -->
+    <color name="azul_institucional">#1F4E79</color>
+    <color name="turquesa">#008C95</color>
+    <color name="amarillo">#F2C14E</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="gris_claro">#F1F3F5</color>
+    <color name="gris_oscuro">#343A40</color>
+</resources>

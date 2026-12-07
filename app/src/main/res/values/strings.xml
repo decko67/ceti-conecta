@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">CETI Conecta</string>
+    <string name="lema">Avisos y objetos perdidos en un solo lugar</string>
+    <string name="canal_avisos">Avisos escolares</string>
+    <string name="canal_avisos_desc">Nuevos avisos publicados en el plantel</string>
+    <string name="canal_recordatorios">Recordatorios</string>
+    <string name="canal_recordatorios_desc">Recordatorios de eventos que marcaste</string>
+    <string name="canal_reportes">Objetos perdidos</string>
+    <string name="canal_reportes_desc">Nuevos reportes de objetos perdidos o encontrados</string>
+</resources>

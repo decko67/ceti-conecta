@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema base de las Activities; los colores de Compose están en ui/theme/Theme.kt -->
+    <style name="Theme.CetiConecta" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/azul_institucional</item>
+        <item name="android:windowBackground">@color/blanco</item>
+    </style>
+</resources>

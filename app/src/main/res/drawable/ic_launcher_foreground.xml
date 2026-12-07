@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logotipo de CETI Conecta: dos globos de diálogo y la silueta del edificio escolar -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Globo de diálogo 1 (blanco) -->
+    <path android:fillColor="#FFFFFF" android:pathData="M33,28 H57 A7,7 0 0 1 64,35 V51 A7,7 0 0 1 57,58 H33 A7,7 0 0 1 26,51 V35 A7,7 0 0 1 33,28 Z M32,56 L29,67 L42,57 Z" />
+    <!-- Silueta del edificio escolar -->
+    <path android:fillColor="#1F4E79" android:pathData="M31,40 L39,33 L47,40 Z M32,40 H46 V49 H32 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M37.5,43 H40.5 V49 H37.5 Z" />
+    <!-- Globo de diálogo 2 (turquesa) -->
+    <path android:fillColor="#2CB5BD" android:pathData="M57,46 H75 A7,7 0 0 1 82,53 V65 A7,7 0 0 1 75,72 H57 A7,7 0 0 1 50,65 V53 A7,7 0 0 1 57,46 Z M74,70 L79,80 L66,71 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M57,59 a2.2,2.2 0 1 0 4.4,0 a2.2,2.2 0 1 0 -4.4,0 Z M63.8,59 a2.2,2.2 0 1 0 4.4,0 a2.2,2.2 0 1 0 -4.4,0 Z M70.6,59 a2.2,2.2 0 1 0 4.4,0 a2.2,2.2 0 1 0 -4.4,0 Z" />
+</vector>
