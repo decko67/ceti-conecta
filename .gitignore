@@ -1,0 +1,18 @@
+# Android Studio / Gradle
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Documentos del equipo (no forman parte del código)
+*.pdf
+/entregas/

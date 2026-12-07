@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "822890814069",
+    "project_id": "ceti-conecta-7bbe4",
+    "storage_bucket": "ceti-conecta-7bbe4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:822890814069:android:388426b0f5211742ca363c",
+        "android_client_info": {
+          "package_name": "mx.ceti.conecta"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "822890814069-l7kg81gqfc2je9q8c1gvebg2dv3qj9id.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "mx.ceti.conecta",
+            "certificate_hash": "faf7caf68ddf84e86f91a4de1ab5b029d84a6652"
+          }
+        },
+        {
+          "client_id": "822890814069-h9gis4rnv0u926vnmatuuj9lut6au772.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZe75-vqT6pZPxYo6-4b7wc2UPdOcV3fQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "822890814069-h9gis4rnv0u926vnmatuuj9lut6au772.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
